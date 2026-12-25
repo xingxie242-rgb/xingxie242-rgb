@@ -32,6 +32,12 @@
 
 > 仓库：[mcp-vision-tools](https://github.com/xingxie242-rgb/mcp-vision-tools)（最小可运行版，含 5 个工具与单元测试）
 
+### 多工具智能体应用系统
+
+构建可调用 MCP 工具、检索私有知识库并能量化评测效果的智能体应用：Agent 工具层（注册、调用日志、失败处理）+ RAG 检索基线（文档切分、中文 TF-IDF）+ 自建评测集（Recall@K / MRR）。知识库为真实整理的 AI 实习岗位文档，计划基于 kotaemon 与 ragas 二次开发做 RAG 落地与评测闭环（保留原许可证与署名）。
+
+> 仓库：[multi-tool-agent](https://github.com/xingxie242-rgb/multi-tool-agent)（可运行骨架，含知识库、评测集与单元测试）
+
 ### DeepSeek Agent + YOLOv8 调优
 
 将 DeepSeek Agent 与 YOLOv8 目标检测结合，探索大模型参与视觉任务分析与模型调优的流程。通过实验迭代，模型 **mAP@0.5 从 0.924 提升至 0.937**。
