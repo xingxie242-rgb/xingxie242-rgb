@@ -30,7 +30,7 @@
 
 基于 MCP 协议封装视觉相关工具，使大模型能够通过标准化接口调用视觉能力。项目重点包括工具定义、参数设计、服务通信与调用链路打通。
 
-> 项目仓库正在整理中，代码、运行说明与调用示例将陆续公开。
+> 仓库：[mcp-vision-tools](https://github.com/xingxie242-rgb/mcp-vision-tools)（最小可运行版，含 5 个工具与单元测试）
 
 ### DeepSeek Agent + YOLOv8 调优
 
